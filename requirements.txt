@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+neo4j
+langchain
+langchain-community
+langchain-google-genai
+google-generativeai
+faiss-cpu
+sentence-transformers
+streamlit
+python-dotenv
+pydantic
+numpy
